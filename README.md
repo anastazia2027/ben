@@ -29,3 +29,7 @@ flutter test
 يتضمن المستودع GitHub Actions workflow ينفّذ التحليل والاختبارات ويبني APK تجريبيًا عند الدفع إلى `main` أو فتح طلب دمج.
 
 بعد نجاح التشغيل، يمكن تنزيل ملف APK من قسم **Artifacts** في صفحة تشغيل GitHub Actions؛ يحتفظ به لمدة 14 يومًا.
+
+## إنشاء APK يدويًا
+
+من تبويب **Actions** اختر **Build Mahami Arabic Android APK** ثم اضغط **Run workflow**. بعد اكتمال التشغيل، نزّل `app-release.apk` من قسم **Artifacts** باسم `mahami-android-apk`.
